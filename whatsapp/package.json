@@ -1,0 +1,15 @@
+{
+  "name": "doktek-whatsapp",
+  "version": "1.0.0",
+  "description": "WhatsApp messaging module for Doktek using Baileys",
+  "type": "module",
+  "scripts": {
+    "send": "node send.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "qrcode-terminal": "^0.12.0",
+    "pino": "^9.0.0"
+  }
+}
