@@ -1,0 +1,21 @@
+{
+  "name": "doktek-video",
+  "version": "1.0.0",
+  "description": "Doktek promotional video with Remotion",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render",
+    "render": "remotion render DokTekComposition out/video.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.290",
+    "remotion": "4.0.290",
+    "react": "18.3.4",
+    "react-dom": "18.3.4"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "typescript": "5.8.3"
+  }
+}
